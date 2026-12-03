@@ -1,7 +1,7 @@
 {
-  "name": "Controle de Jornada",
-  "short_name": "Jornada",
-  "description": "Aplicativo de registro de ponto dos funcionários",
+  "name": "Registro de Ponto Innova",
+  "short_name": "Ponto Innova",
+  "description": "Aplicativo de registro de ponto dos funcionários da Innova",
   "start_url": "./index.html",
   "display": "standalone",
   "background_color": "#f1f5f9",
