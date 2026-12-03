@@ -147,7 +147,8 @@
       const { error } = await supabaseClient.auth.signInWithOAuth({
         provider: 'google',
         options: {
-          redirectTo: window.location.origin 
+          // URL FIXA DO GITHUB PAGES PARA O LOGIN FUNCIONAR ONLINE E NO CELULAR
+          redirectTo: 'https://souzand.github.io/employee-clock/' 
         }
       });
       if (error) alert('Erro no login: ' + error.message);
